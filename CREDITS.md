@@ -1,0 +1,17 @@
+# Survivor Horde credits
+- Zombie model: "Zombie" by Quaternius (Zombie Apocalypse Kit), CC0 / public domain, via Poly Pizza (https://poly.pizza/m/JoBvxIUpZP). Simplified with gltfpack.
+- Boss model: "Yeti" by Quaternius (Ultimate Monsters), CC0 / public domain, via Poly Pizza (https://poly.pizza/m/S1E7idPFhe). Recolored as The Rotten Giant.
+- Girls' face tokens and icons: from Survivor House (our own art).
+- Engine: three.js (MIT).
+- v3 monsters (all CC0 / public domain, by Quaternius, via Poly Pizza, simplified with gltfpack):
+  - Crawler: "Zombie" (https://poly.pizza/m/VlXjG0N8Eg), Crawl animation
+  - Leaper: "Ninja" (https://poly.pizza/m/mCNoqcqpvC)
+  - Bloater: "Green Blob" (https://poly.pizza/m/y4kJh8EeYS)
+  - Ghost: "Ghost" (https://poly.pizza/m/Iip30bDHmu)
+  - Screamer: "Alien" (https://poly.pizza/m/RRliSQBP7r)
+  - Brute: "Orc Enemy" (https://poly.pizza/m/Q3z8ZX4kUy)
+  - Boss The Plague Witch: "Wizard" (https://poly.pizza/m/o87Upt5uHX)
+- Music and ambience: procedural Web Audio (generated in the game, no audio files).
+- v4: the Hollow Chapel map, grass, debris, lamps, rain, leaves, fog, crows, decals and the day-to-night lighting are all built in code (no new asset files). New icon banish.svg is our own.
+- v5: the Rift, loot, containers, extraction and stash are built in code (no new asset files). New icons bag.svg, extract.svg and r-*.svg (rarities) are our own.
+- v6: spell weapons, relics, skills, Forge and Battery Saver are built in code (no new asset files). New icons (w-*, s-*, essence, forge, battery, relic, sparkle) are our own.
